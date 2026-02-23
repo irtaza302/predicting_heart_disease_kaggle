@@ -4,6 +4,7 @@ Heart Disease Prediction - Kaggle Playground Series S6E2
 Predict the likelihood of heart disease using ROC-AUC evaluation
 """
 
+import utils.session
 import pandas as pd
 import numpy as np
 from sklearn.model_selection import StratifiedKFold, cross_val_score
